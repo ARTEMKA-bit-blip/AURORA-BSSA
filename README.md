@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/35536875/README.md)
 <div align="center">
 
 <img src="assets/AURORA_COVER.png" alt="AURORA BSSA Automation Hub — interface and game preview" width="100%" />
@@ -7,16 +8,27 @@
 **BSSA Automation Hub · Clean interface · Configurable workflows**
 
 [![BSSA](https://img.shields.io/badge/GAME-BSSA-0c7466?style=for-the-badge)](https://www.roblox.com/games/138981531711632)
-![Trial](https://img.shields.io/badge/FREE_TRIAL-31_MINUTES-19a882?style=for-the-badge)
+![Free Access](https://img.shields.io/badge/FREE_ACCESS-UNLIMITED-19a882?style=for-the-badge)
 ![Premium](https://img.shields.io/badge/PREMIUM-65_ROBUX-263c3a?style=for-the-badge)
+![Version](https://img.shields.io/badge/VERSION-2.7.30-31544c?style=for-the-badge)
 ![No Key](https://img.shields.io/badge/KEY-NOT_REQUIRED-a8dfcc?style=for-the-badge&labelColor=31544c)
 [![Reviewed on ScriptBlox](https://scriptblox.com/badge/X2-POLLENBee-Swarm-Simulator-Ascended-BSSA-MACRO-237346)](https://scriptblox.com/script/X2-POLLENBee-Swarm-Simulator-Ascended-BSSA-MACRO-237346)
 
-**[English](#english) · [Русский](#russian) · [Get started](#launch--english) · [Features](#features--english)**
+**[English](#english) · [Русский](#russian) · [Get started](#launch--english) · [Features](#features--english) · [Changelog](#changelog)**
 
 *Independent fan-made project. Not affiliated with or endorsed by Roblox or the game developers.*
 
 </div>
+
+---
+
+<a id="changelog"></a>
+## Update v2.7.30
+
+- Unlimited Free Access to core features.
+- Updated Free Access interface.
+- Premium-exclusive tabs remain restricted to Premium users.
+- Reduced server-side usage telemetry.
 
 ---
 
@@ -27,7 +39,7 @@
 
 **AURORA** is a configurable third-party automation interface for **Bee Swarm Simulator Ascended (BSSA)**. Manage farming, token collection, hive conversion, quests, mobs, selected items and session data from a single mint-and-teal dashboard.
 
-> **31 minutes of free active farming** to explore the features. Trial usage is cumulative across sessions. **Lifetime Premium** requires ownership of a designated **65 Robux UGC item**; no recurring subscription.
+> **Unlimited Free Access** to core farming features. **Lifetime Premium** unlocks additional features through ownership of a designated **65 Robux UGC item**. No key or recurring subscription required.
 
 <a id="launch--english"></a>
 ### Quick start
@@ -51,7 +63,7 @@ loadstring(game:HttpGet("https://is.gd/GUogOl?v=" .. tostring(os.time()), true))
 | **Farming** | Configurable auto farming, selected fields, pollen and token collection |
 | **Conversion** | Automatic return to hive at chosen backpack capacity |
 | **Movement** | Tween/field travel options, WalkSpeed, TweenSpeed and configurable search radii |
-| **Boosts** | Field boosting, timers, cooldowns and optional field restrictions |
+| **Boosts** | Field boosting, cooldowns and optional field restrictions |
 | **Quests · Premium** | Selected NPC quest completion and separate completed-quest hand-in |
 | **Combat · Premium** | Mob targeting, cooldowns, configurable boss locations and movement patterns |
 | **Items** | Free Sprinkler management; selected automatic consumables require Premium |
@@ -65,21 +77,22 @@ loadstring(game:HttpGet("https://is.gd/GUogOl?v=" .. tostring(os.time()), true))
 <div align="center">
 <table>
 <tr>
-<td width="50%"><img src="assets/AURORA_HOME.png" alt="AURORA Home — trial and session overview" width="100%" /></td>
+<td width="50%"><img src="assets/AURORA_HOME.png" alt="AURORA Home — session overview" width="100%" /></td>
 <td width="50%"><img src="assets/AURORA_SETUP.png" alt="AURORA setup diagnostics and activity log" width="100%" /></td>
 </tr>
-<tr><td align="center"><sub>HOME · Session overview & trial</sub></td><td align="center"><sub>SETUP · Diagnostics & event log</sub></td></tr>
+<tr><td align="center"><sub>HOME · Session overview</sub></td><td align="center"><sub>SETUP · Diagnostics & event log</sub></td></tr>
 </table>
 </div>
 
-### Free access and Premium
+### Free Access and Premium
 
-| | Free trial | Lifetime Premium |
+| | Free Access | Lifetime Premium |
 |:--|:--|:--|
-| Duration | **31 minutes** of qualifying active farming, cumulative | No trial countdown |
+| Access | **Unlimited core features** | **Core and Premium features** |
 | Payment | Free | **One-time 65 Robux UGC purchase** |
-| Access | Test available features during the trial | Continue access after trial expiration |
-| Ownership | Not required for trial | Roblox item ownership check |
+| Farming and conversion | Available | Available |
+| Premium-exclusive tabs | Locked | Unlocked |
+| UGC ownership | Not required | Roblox item ownership check |
 
 **[View Premium UGC](https://www.roblox.com/catalog/93446334288846/Korblox-Emo-Slender-Girl-Avatar-Headles-Y2K-Blox)** · **[Visit Fit Flip](https://www.roblox.com/games/135556895866044/FIT-FLIP-Avatar-Outfit-Mall)**
 
@@ -88,7 +101,7 @@ The item is published through the developer's Roblox account; Fit Flip belongs t
 ### Privacy and project status
 
 - First-launch and usage analytics are **optional and require consent**; declining analytics does not block the interface.
-- Trial progress and configuration are stored locally. Client-side integrity checks are not tamper-proof.
+- Configuration is stored locally. Client-side integrity checks are not tamper-proof.
 - **Information-only distribution:** no individual setup support, bug-report inbox, feature-request queue or troubleshooting service.
 - Third-party automation can conflict with game/platform rules. Use only where permitted; account and compatibility risks are yours to evaluate.
 
@@ -101,7 +114,14 @@ The item is published through the developer's Roblox account; Fit Flip belongs t
 
 **AURORA** — настраиваемый сторонний интерфейс автоматизации для **Bee Swarm Simulator Ascended (BSSA)**. В едином мятно-зелёном меню собраны фарм, сбор токенов, конвертация мёда, квесты, мобы, предметы и подробная статистика.
 
-> **31 минута бесплатного активного фарма** для знакомства с возможностями. Использованное время сохраняется между запусками. **Бессрочный Premium** открывается при наличии специального **UGC за 65 Robux**, без подписки.
+> **Безлимитный Free Access** к основным функциям. **Бессрочный Premium** открывает дополнительные возможности при наличии специального **UGC за 65 Robux**. Без ключей и подписки.
+
+### Обновление v2.7.30
+
+- Безлимитный доступ к основным бесплатным функциям.
+- Обновлён интерфейс Free Access.
+- Закрытые вкладки по-прежнему доступны только в Premium.
+- Сокращён объём телеметрии, отправляемой на сервер.
 
 ### Быстрый запуск
 
@@ -123,7 +143,7 @@ loadstring(game:HttpGet("https://is.gd/GUogOl?v=" .. tostring(os.time()), true))
 | **Farming** | Фарм выбранных полей, сбор пыльцы и токенов, параметры маршрута |
 | **Conversion** | Возврат к улью при заданном заполнении рюкзака |
 | **Movement** | Tween, скорость ходьбы и перемещения, радиусы и границы полей |
-| **Boosts** | Бустеры полей, кулдауны, таймеры и ограничения по полям |
+| **Boosts** | Бустеры полей, кулдауны и ограничения по полям |
 | **Quests · Premium** | Автовыполнение квестов выбранных NPC и отдельная автоматическая сдача |
 | **Combat · Premium** | Мобы, отслеживание откатов, точки и маршруты для боссов |
 | **Items** | Sprinkler доступен бесплатно; часть автоматизации расходников требует Premium |
@@ -140,18 +160,19 @@ loadstring(game:HttpGet("https://is.gd/GUogOl?v=" .. tostring(os.time()), true))
 <td width="50%"><img src="assets/AURORA_HOME.png" alt="Главная вкладка AURORA" width="100%" /></td>
 <td width="50%"><img src="assets/AURORA_SETUP.png" alt="Диагностика и журнал AURORA" width="100%" /></td>
 </tr>
-<tr><td align="center"><sub>HOME · Статистика и пробный период</sub></td><td align="center"><sub>SETUP · Проверка и журнал событий</sub></td></tr>
+<tr><td align="center"><sub>HOME · Статистика сессии</sub></td><td align="center"><sub>SETUP · Проверка и журнал событий</sub></td></tr>
 </table>
 </div>
 
 ### Бесплатно и Premium
 
-| | Пробный период | Premium навсегда |
+| | Free Access | Бессрочный Premium |
 |:--|:--|:--|
-| Доступ | **31 минута** активного фарма суммарно | Без ограничения пробным периодом |
+| Доступ | **Основные функции без ограничений** | **Основные и Premium-функции** |
 | Стоимость | Бесплатно | **65 Robux, один раз** |
-| Условие | Для пробы UGC не нужен | Требуется владение определённым UGC |
-| Проверка | Таймер с сохранением прогресса | Проверка наличия предмета Roblox |
+| Фарм и конвертация | Доступны | Доступны |
+| Premium-вкладки | Заблокированы | Разблокированы |
+| Владение UGC | Не требуется | Проверяется наличие предмета Roblox |
 
 **[UGC для Premium](https://www.roblox.com/catalog/93446334288846/Korblox-Emo-Slender-Girl-Avatar-Headles-Y2K-Blox)** · **[Магазин Fit Flip](https://www.roblox.com/games/135556895866044/FIT-FLIP-Avatar-Outfit-Mall)**
 
@@ -160,7 +181,7 @@ UGC опубликован на аккаунте разработчика, Fit F
 ### Конфиденциальность и поддержка
 
 - Аналитика первого запуска и использования **добровольная**, отправляется с согласия. Отказ не блокирует интерфейс.
-- Настройки и время пробного периода сохраняются локально. Проверка целостности не равна полноценной криптографической защите.
+- Настройки сохраняются локально. Проверка целостности не равна полноценной криптографической защите.
 - **Репозиторий — информационная витрина:** индивидуальной техподдержки, приёма жалоб, предложений и разбора ошибок нет.
 - Сторонняя автоматизация может противоречить правилам игры или платформы. Используйте только там, где это разрешено, и учитывайте риски для аккаунта.
 
