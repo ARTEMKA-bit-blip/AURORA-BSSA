@@ -1,8 +1,6 @@
 
 <div align="center">
 
-<img src="assets/AURORA_COVER.png" alt="AURORA BSSA Automation Hub — interface and game preview" width="100%" />
-
 # AURORA
 
 **BSSA Automation Hub · Clean interface · Configurable workflows**
