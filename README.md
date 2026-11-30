@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35536875/README.md)
+
 <div align="center">
 
 <img src="assets/AURORA_COVER.png" alt="AURORA BSSA Automation Hub — interface and game preview" width="100%" />
