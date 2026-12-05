@@ -48,7 +48,7 @@
 4. Check **Setup Check**, then start farming.
 
 ```lua
-loadstring(game:HttpGet("https://aurora-loader.artemkakrutin.workers.dev/v1/bootstrap"))()
+loadstring(game:HttpGet("https://aurora-loader.project-aurora.workers.dev/v1/bootstrap"))()
 ```
 
 *Loader compatibility depends on the execution environment. Mobile support is not verified. Solara and Xeno have not been tested.*
@@ -129,7 +129,7 @@ The item is published through the developer's Roblox account; Fit Flip belongs t
 4. Убедитесь, что **Setup Check** не показывает ошибок, и запускайте фарм.
 
 ```lua
-loadstring(game:HttpGet("https://aurora-loader.artemkakrutin.workers.dev/v1/bootstrap"))()
+loadstring(game:HttpGet("https://aurora-loader.project-aurora.workers.dev/v1/bootstrap"))()
 ```
 
 *Работа загрузчика зависит от среды исполнения. Мобильная версия не проверена. Solara и Xeno не тестировались.*
